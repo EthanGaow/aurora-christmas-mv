@@ -21,3 +21,7 @@ python3 -m http.server 8000
 ```
 
 也可以直接开启本仓库的 **GitHub Pages**（Source 选择 `main` 分支根目录）在线公开访问。
+
+## 许可
+
+禁止商用。本项目仅供个人学习、展示和非商业使用。未经许可，不得用于商业用途。详见 [LICENSE](LICENSE)。
